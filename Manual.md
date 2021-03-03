@@ -45,13 +45,6 @@ The level parameter determines which taxonomic levels to use for classification.
 
 After entering the command, you will be prompted to enter the file names of your training data and metadata file.
 
-### Prediction with trained model ###
-
-To predict an unknown profile using a trained model, run the following command.
-```model.predict('testing_data.csv')```
-
-This will return a prediction based on the trained model used. MegaDL provides a set of pretrained models for quick analysis. 
-
 #### Criteria for feature selection ####
 **Genus Level** and **Species Level** tabs return genus and species level from the dataset as the feature. **All Level** tab tracks back the taxon level for unclassified higher order.  
 
@@ -63,3 +56,11 @@ This field is getting a floating number to remove profiles and their abundances 
 
 #### Normalization ####
 There is a choice for normalizing the data. Normalization is achieved using the cumulative sum scaling (CSS) method. 
+
+### Prediction with trained model ###
+
+To predict an unknown profile using a trained model, run the following command.
+```model.predict('testing_data.csv')```
+
+This will return a prediction based on the trained model used. MegaDL provides a set of pretrained models for quick analysis. 
+
