@@ -23,8 +23,21 @@ The general workflow is described in below.
 Download the python file from...
 
 ## Getting Started
-TBD
+The following packages are required to run MegaDL:
+* Numpy
+* Tensorflow(1.5)
+* Pandas
+* Sklearn
 
+These packages can be installed by running the following commands in a console:
+```pip install numpy
+pip install  "tensorflow>=1.15,<2.0"
+pip install pandas
+pip install sklearn```
+
+Once all packages have been installed, import the MegaDL python file into your python instance as follows:
+```python
+import MegaDL```
 
 ### Data Input ###
 
@@ -37,8 +50,8 @@ With Kraken2 installed, follow the instructions at https://github.com/DerrickWoo
 ### Training the Model ###
 
 To train the model, run the following command:
-```model = RunAnalysis(GridSearch = True, Threshold = 0.05, Normalize = True, level = 'All')```
-The GridSearch parameters can be used to levrage randomized grid search for hyperparameter optimization of the model.
+```model = Train_model(GridSearch = True, Threshold = 0.05, Normalize = True, level = 'All')```
+The GridSearch parameters can be used to leverage randomized grid search for hyperparameter optimization of the model.
 The threshold parameter is used to prune the data of abundances that fall below the threshold, which tends to increase the accuracy of the model.
 The normalization parameter executes data normalization when set to true.
 The level parameter determines which taxonomic levels to use for classification. Options are: 'All', 'Species', and 'Genus'
@@ -60,7 +73,8 @@ There is a choice for normalizing the data. Normalization is achieved using the 
 ### Prediction with trained model ###
 
 To predict an unknown profile using a trained model, run the following command.
-```model.predict('testing_data.csv')```
+```Predict(model)```
+Then enter the path of the dataset for which you wish to predict disease status.
 
 This will return a prediction based on the trained model used. MegaDL provides a set of pretrained models for quick analysis. 
 
