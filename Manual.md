@@ -33,11 +33,13 @@ These packages can be installed by running the following commands in a console:
 ```pip install numpy
 pip install  "tensorflow>=1.15,<2.0"
 pip install pandas
-pip install sklearn```
+pip install sklearn
+```
 
 Once all packages have been installed, import the MegaDL python file into your python instance as follows:
 ```python
-import MegaDL```
+import MegaDL
+```
 
 ### Data Input ###
 
