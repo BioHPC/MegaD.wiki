@@ -9,8 +9,7 @@ Welcome to the MegaDL wiki.
 ## Publications
 
 ## Download
-MegaDL is available for download along with a set of pre-trained models for Diabetes (T1 + T2), Cirrhosis, and Obesity.
-Follow this link for download: 
+MegaD is available for download along with all tested datasets is available at github.com.BioHPC/MegaD
 
 ## Authors/Contibutors
 Yassin Mreyoud
