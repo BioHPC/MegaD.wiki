@@ -11,6 +11,6 @@ Welcome to the MegaDL wiki.
 ## Download
 MegaD is available for download along with all tested datasets [here](https://www.github.com/BioHPC/MegaD)
 
-## Authors/Contibutors
+## Authors/Contributors
 Yassin Mreyoud
 Tae-Hyuk Ahn
